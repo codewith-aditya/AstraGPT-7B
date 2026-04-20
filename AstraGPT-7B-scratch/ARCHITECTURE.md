@@ -56,7 +56,7 @@ Logits
 ### 1. Grouped Query Attention (GQA)
 - 32 Query heads, 8 KV heads (4 Q share each KV)
 - 4x less KV cache at inference
-- Used in LLaMA-3, Mistral, Qwen2.5
+- Used in LLaMA-3, Mistral, Astra-V2
 
 ### 2. RoPE (Rotary Position Embeddings)
 - theta = 1,000,000 for long context support

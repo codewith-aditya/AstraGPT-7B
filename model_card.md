@@ -1,11 +1,11 @@
 ---
-base_model: Qwen/Qwen2.5-Coder-7B-Instruct
+base_model: Tantra/AstraBase-7B
 language:
   - en
 license: apache-2.0
 tags:
-  - qwen2.5
-  - qwen
+  - astra
+  - astra
   - coding
   - reasoning
   - fine-tuned
@@ -20,7 +20,7 @@ model_creator: Tantra AI Labs
 
 # AstraGPT-7B
 
-**AstraGPT-7B** is a fine-tuned version of [Qwen2.5-Coder-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct), trained on a reasoning dataset with `<think>` tag support.
+**AstraGPT-7B** is a fine-tuned version of [AstraBase-7B](https://huggingface.co/Tantra/AstraBase-7B), trained on a reasoning dataset with `<think>` tag support.
 
 Built by **Aditya Wakharkar** @ [Tantra AI Labs](https://github.com/codewith-aditya).
 
@@ -28,7 +28,7 @@ Built by **Aditya Wakharkar** @ [Tantra AI Labs](https://github.com/codewith-adi
 
 ## Model Description
 
-This model extends Qwen2.5-Coder-7B-Instruct with:
+This model extends AstraBase-7B with:
 - Chain-of-thought reasoning via `<think>...</think>` tags
 - AstraGPT assistant persona
 - Better step-by-step problem solving for coding tasks
@@ -112,7 +112,7 @@ model = AutoModelForCausalLM.from_pretrained(
 
 | Property | Value |
 |----------|-------|
-| Base Model | `Qwen/Qwen2.5-Coder-7B-Instruct` |
+| Base Model | `Tantra/AstraBase-7B` |
 | Method | LoRA (PEFT) |
 | Library | Unsloth + HuggingFace PEFT |
 | Hardware | Kaggle T4 GPU |
@@ -136,7 +136,7 @@ model = AutoModelForCausalLM.from_pretrained(
 ```bibtex
 @misc{astragpt7b2026,
   author = {Aditya Wakharkar},
-  title = {AstraGPT-7B: Fine-tuned Qwen2.5-Coder with Reasoning},
+  title = {AstraGPT-7B: Fine-tuned AstraBase with Reasoning},
   year = {2026},
   publisher = {HuggingFace},
   organization = {Tantra AI Labs},

@@ -1,5 +1,5 @@
 ---
-base_model: Qwen/Qwen2.5-Coder-7B-Instruct
+base_model: Tantra/AstraBase-7B
 language:
   - en
 license: apache-2.0

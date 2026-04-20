@@ -1,6 +1,6 @@
 """
 AstraGPT-7B — Fine-tune Script
-LoRA fine-tuning of Qwen2.5-Coder-7B-Instruct with Unsloth
+LoRA fine-tuning of AstraBase-7B with Unsloth
 Tantra AI Labs | github.com/codewith-aditya
 
 Requirements:
@@ -25,7 +25,7 @@ from transformers import TrainingArguments
 # ============================================================
 # 3. CONFIG
 # ============================================================
-BASE_MODEL = "Qwen/Qwen2.5-Coder-7B-Instruct"
+BASE_MODEL = "Tantra/AstraBase-7B"
 OUTPUT_DIR = "./astragpt-adapter"
 HF_REPO = "adityawakharkar/AstraGPT-7B"  # push to hub
 
